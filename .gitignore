@@ -1,0 +1,17 @@
+# Local IDE settings
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+
+# Temporary files
+*.unitypackage
+*.tmp
+*.bak
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

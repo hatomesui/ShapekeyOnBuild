@@ -1,0 +1,21 @@
+{
+    "name": "SuiSite.Tools.ShapekeyOnBuild.Editor",
+    "rootNamespace": "SuiSite.Tools.Editor",
+    "references": [
+        "SuiSite.Tools.ShapekeyOnBuild",
+        "nadena.dev.ndmf"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "VRCSDKBase.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
