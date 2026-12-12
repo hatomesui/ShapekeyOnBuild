@@ -1,0 +1,16 @@
+{
+  "name": "com.suisite.shapekey-on-build",
+  "displayName": "ShapekeyOnBuild",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "ビルド時のシェイプキーを、編集時のものから変更します。アバターにシーン上で笑っていてほしいときなどに使えます。",
+  "author": {
+    "name": "hatomesui",
+    "url": "https://github.com/hatomesui"
+  },
+  "url": "https://github.com/hatomesui/ShapekeyOnBuild",
+  "vpmDependencies": {
+    "nadena.dev.ndmf": ">=1.10.0",
+    "com.vrchat.avatars": ">=3.7.0"
+  }
+}
